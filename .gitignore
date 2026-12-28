@@ -1,0 +1,12 @@
+*.xlsx
+*.xls
+*.csv
+*.xz
+*.sqlite
+data/
+data_public/
+results/
+results_colab/
+__pycache__/
+.ipynb_checkpoints/
+CHANGELOG.md
